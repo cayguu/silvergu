@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>[ SilverGU ] // 个人档案库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,500..800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700;900&family=Outfit:wght@300;400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash__fill"></div>
+    <div class="splash__bar-track"><div class="splash__bar"></div></div>
+    <div class="splash__readout"><span class="splash__num" id="pct">0</span><span class="splash__pct">%</span></div>
+    <div class="splash__brand">
+      <span class="splash__name">[ SILVERGU ]</span>
+      <span class="splash__tag">// PERSONAL ARCHIVE　INITIALIZING</span>
+    </div>
+    <div class="splash__code">// SYS.LOAD　v0.4.0</div>
+  </div>
+
+  <div class="page" id="page">
+    <div class="sysbar">
+      <span class="micro">// CONTACT ME: caygu@qq.com</span>
+      <span class="sys-right"><span class="micro">PERSONAL ARCHIVE</span></span>
+    </div>
+
+    <header class="site-head">
+      <a class="brand" href="#"><span class="bracket">[</span> <strong>SilverGU</strong> <span class="bracket">]</span></a>
+      <nav aria-label="主导航">
+        <a class="active" href="index.html">首页</a>
+        <a href="articles.html">文章</a>
+        <a href="visual.html">视觉</a>
+        <a href="oc.html">OC</a>
+      </nav>
+      <button id="theme-toggle" type="button" aria-label="切换亮暗主题">THEME ⇄</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-dots" aria-hidden="true"></div>
+        <span class="ghost" aria-hidden="true">ARCHIVE</span>
+        <div class="hero-inner">
+          <p class="latin-band stagger"><span>ARCHIVE SYSTEM: SIGNAL FEED</span><strong>PERSONAL LOG</strong></p>
+          <p class="micro stagger" id="home-updated"></p>
+          <h1 class="stagger">把想说的话，<br>存进一座档案库。</h1>
+          <p class="lead stagger">这里记录长文、笔记与影像。没有算法推荐，只有按时间排列的信号。</p>
+          <div class="actions stagger">
+            <a class="action" href="articles.html"><span class="action__icon" aria-hidden="true"><i></i></span><span class="action__label">阅读文章 →</span></a>
+            <a class="action action--ghost" href="visual.html">查看视觉 →</a>
+          </div>
+        </div>
+        <div class="hero-foot micro"><span>SEC.01 / RECORDS</span><span>01 / 04</span></div>
+      </section>
+
+      <div class="hazard" aria-hidden="true"></div>
+
+      <section id="archive" class="section section--contour reveal">
+        <span class="divider" aria-hidden="true"></span>
+        <div class="section-title">
+          <span class="section-slide" aria-hidden="true"><i></i></span>
+          <span class="eyebrow">RECENT</span>
+          <h2>最近记录</h2>
+          <span class="micro" id="home-entry-count"></span>
+        </div>
+        <div class="layout">
+          <!-- 内容来自 content/site-data.js 的 posts；显示最新三篇文章 -->
+          <div class="posts" id="home-posts"></div>
+          <aside>
+            <div class="panel" id="about">
+              <p class="eyebrow">SYSTEM</p>
+              <h2>系统状态</h2>
+              <dl>
+                <div><dt>文章</dt><dd id="stat-posts">03</dd></div>
+                <div><dt>视觉</dt><dd id="stat-gallery">05</dd></div>
+                <div><dt>标签</dt><dd id="stat-tags">05</dd></div>
+                <div><dt>托管</dt><dd id="stat-host">GH PAGES</dd></div>
+              </dl>
+            </div>
+            <div class="panel">
+              <p class="eyebrow">MANIFEST</p>
+              <h2>载荷清单</h2>
+              <p class="spec-note">在册两类信号：技术长文按序列归档，影像按日期封存为图版。</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="works" class="section section--tint section--contour reveal">
+        <span class="divider" aria-hidden="true"></span>
+        <div class="section-title">
+          <span class="section-slide" aria-hidden="true"><i></i></span>
+          <span class="eyebrow">GALLERY</span>
+          <h2>作品档案</h2>
+          <span class="micro">// SEC.03 / 摄影 / 绘画</span>
+        </div>
+        <!-- 内容来自 content/site-data.js 的 gallery + home.galleryDates -->
+        <div class="gallery" id="home-gallery"></div>
+      </section>
+
+      <section id="oc" class="section reveal">
+        <div class="oc-wall" aria-hidden="true"><span class="oc-wall__bar"><i class="oc-wall__tail"></i></span></div>
+        <span class="divider" aria-hidden="true"></span>
+        <div class="section-title">
+          <span class="section-slide" aria-hidden="true"><i></i></span>
+          <span class="eyebrow">OC</span>
+          <h2>OC 产物</h2>
+          <span class="micro">// SEC.04 / 故事设定 / 05 条线索</span>
+        </div>
+        <!-- 内容来自 content/site-data.js 的 ocCards；位置由 styles.css 的 nth-child 写死 -->
+        <div class="oc-grid" id="home-oc"></div>
+      </section>
+    </main>
+
+    <footer><span>© 2026 [ SilverGU ]</span><span>// 风格练习同人，不含官方素材</span></footer>
+  </div>
+
+  <script src="content/site-data.js?v=20261217e"></script>
+  <script src="site.js?v=20261217e"></script>
+</body>
+</html>

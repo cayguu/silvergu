@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>视觉档案 // 个人档案库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,500..800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700;900&family=Outfit:wght@300;400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css?v=20261217e">
+</head>
+<body>
+  <div class="page page--slow-titles" id="page">
+    <div class="sysbar">
+      <span class="micro">// CONTACT ME: caygu@qq.com</span>
+      <span class="sys-right"><span class="micro">PERSONAL ARCHIVE</span></span>
+    </div>
+
+    <header class="site-head">
+      <a class="brand" href="index.html"><span class="bracket">[</span> <strong>SilverGU</strong> <span class="bracket">]</span></a>
+      <nav aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="articles.html">文章</a>
+        <a class="active" href="visual.html">视觉</a>
+        <a href="oc.html">OC</a>
+      </nav>
+      <button id="theme-toggle" type="button" aria-label="切换亮暗主题">THEME ⇄</button>
+    </header>
+
+    <main>
+      <section class="page-head section--contour">
+        <span class="ghost" aria-hidden="true">VISUAL</span>
+        <div class="page-head-inner stagger">
+          <a class="back-link" href="index.html">← 返回首页</a>
+          <p class="latin-band"><span>ARCHIVE SYSTEM: SIGNAL FEED</span><strong>VISUAL LOG</strong></p>
+          <h1>视觉档案</h1>
+          <p class="micro" id="visual-count">// 绘画 · 摄影　05 PLATES / 04 DATES</p>
+        </div>
+      </section>
+
+      <div class="hazard" aria-hidden="true"></div>
+
+      <section class="timeline-page section--contour">
+        <span class="divider" aria-hidden="true"></span>
+        <div class="section-title">
+          <span class="section-slide" aria-hidden="true"><i></i></span>
+          <span class="eyebrow">TIMELINE</span>
+          <h2>上传记录</h2>
+          <span class="micro">// 想以二游的方式说话（bushi</span>
+        </div>
+        <p class="timeline-intro">时间导轨已就绪。各批次图版按封存时点锚定成列，沿轨推进即可逐日调阅。</p>
+
+        <!-- 时间轴来自 content/site-data.js 的 timeline + gallery -->
+        <div class="timeline" id="timeline"></div>
+      </section>
+    </main>
+
+    <footer><span>© 2026 [ SilverGU ]</span><span>// 风格练习同人，不含官方素材</span></footer>
+  </div>
+
+  <script src="content/site-data.js?v=20261217e"></script>
+  <script src="site.js?v=20261217e"></script>
+</body>
+</html>

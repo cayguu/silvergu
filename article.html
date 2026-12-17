@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>文章阅读 // 个人档案库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,500..800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700;900&family=Outfit:wght@300;400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css?v=20261217e">
+</head>
+<body>
+  <div class="page" id="page">
+    <div class="sysbar">
+      <span class="micro">// CONTACT ME: caygu@qq.com</span>
+      <span class="sys-right"><span class="micro">PERSONAL ARCHIVE</span></span>
+    </div>
+
+    <header class="site-head">
+      <a class="brand" href="index.html"><span class="bracket">[</span> <strong>SilverGU</strong> <span class="bracket">]</span></a>
+      <nav aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a class="active" href="articles.html">文章</a>
+        <a href="visual.html">视觉</a>
+        <a href="oc.html">OC</a>
+      </nav>
+      <button id="theme-toggle" type="button" aria-label="切换亮暗主题">THEME ⇄</button>
+    </header>
+
+    <main>
+      <section class="page-head">
+        <span class="ghost" aria-hidden="true">LOG</span>
+        <div class="page-head-inner stagger">
+          <a class="back-link" id="article-back" href="articles.html">← 返回文章列表</a>
+          <p class="latin-band"><span>ARCHIVE SYSTEM: SIGNAL FEED</span><strong>ARTICLE LOG</strong></p>
+          <h1 id="article-title">从零搭一个属于自己的博客</h1>
+          <p class="micro" id="article-date">// 随笔　2026.12.14　·　约 8 分钟阅读</p>
+        </div>
+      </section>
+
+      <div class="hazard" aria-hidden="true"></div>
+
+      <div class="article-layout">
+        <article>
+          <div class="article-meta">
+            <span class="micro" id="article-cat">// 分类　随笔</span>
+            <span class="chips" id="article-tags"><span>设计</span><span>归档</span></span>
+          </div>
+          <div class="article-body" id="article-body"></div>
+          <div class="article-foot">
+            <a class="back-link" id="prev-post" href="articles.html">← 上一篇</a>
+            <a class="back-link" id="next-post" href="articles.html">下一篇 →</a>
+          </div>
+        </article>
+
+        <aside class="toc">
+          <div class="toc-box">
+            <p class="eyebrow">INDEX</p>
+            <h2>目录</h2>
+            <nav class="toc-list" id="toc-list" aria-label="文章目录"></nav>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer><span>© 2026 [ SilverGU ]</span><span>// 风格练习同人，不含官方素材</span></footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大查看">
+    <button class="lightbox-close" type="button" aria-label="关闭">×</button>
+    <img src="" alt="放大查看">
+    <span class="lightbox-cap"></span>
+  </div>
+
+  <!-- 正文已迁移到 content/site-data.js；本页只负责阅读与目录 -->
+  <script src="content/site-data.js?v=20261217e"></script>
+  <script src="site.js?v=20261217e"></script>
+</body>
+</html>

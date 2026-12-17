@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>图片详情 // 个人档案库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,500..800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700;900&family=Outfit:wght@300;400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css?v=20261217e">
+</head>
+<body>
+  <div class="page" id="page">
+    <div class="sysbar">
+      <span class="micro">// CONTACT ME: caygu@qq.com</span>
+      <span class="sys-right"><span class="micro">PERSONAL ARCHIVE</span></span>
+    </div>
+
+    <header class="site-head">
+      <a class="brand" href="index.html"><span class="bracket">[</span> <strong>SilverGU</strong> <span class="bracket">]</span></a>
+      <nav aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="articles.html">文章</a>
+        <a class="active" href="visual.html">视觉</a>
+        <a href="oc.html">OC</a>
+      </nav>
+      <button id="theme-toggle" type="button" aria-label="切换亮暗主题">THEME ⇄</button>
+    </header>
+
+    <main>
+      <section class="page-head section--contour">
+        <span class="ghost" aria-hidden="true">GALLERY</span>
+        <div class="page-head-inner stagger">
+          <a class="back-link" id="gallery-back" href="visual.html">← 返回时间轴列表</a>
+          <p class="latin-band"><span>ARCHIVE SYSTEM: SIGNAL FEED</span><strong>VISUAL LOG</strong></p>
+          <h1>图片档案</h1>
+          <p class="micro" id="gallery-date">// 上传日期　2026.12.10</p>
+        </div>
+      </section>
+
+      <div class="hazard" aria-hidden="true"></div>
+
+      <section class="gallery-page section--contour reveal">
+        <span class="divider" aria-hidden="true"></span>
+        <div class="section-title">
+          <span class="section-slide" aria-hidden="true"><i></i></span>
+          <span class="eyebrow">COLLECTION</span>
+          <h2>当日影像</h2>
+          <span class="micro">点击图片可放大查看</span>
+        </div>
+        <p class="gallery-intro" id="gallery-intro"></p>
+        <p class="gallery-intro micro" id="gallery-empty" hidden>// 该日期暂无条目</p>
+
+        <!-- 内容来自 content/site-data.js 的 gallery，页面按 URL 中的日期自动过滤 -->
+        <div class="feed" id="feed"></div>
+        <div class="gallery-foot">
+          <a class="back-link" id="prev-group" href="gallery.html">← 上一组</a>
+          <a class="back-link" id="next-group" href="gallery.html">下一组 →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>© 2026 [ SilverGU ]</span><span>// 风格练习同人，不含官方素材</span></footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大查看">
+    <button class="lightbox-close" type="button" aria-label="关闭">×</button>
+    <img src="" alt="放大查看">
+    <span class="lightbox-cap"></span>
+  </div>
+
+  <script src="content/site-data.js?v=20261217e"></script>
+  <script src="site.js?v=20261217e"></script>
+</body>
+</html>
