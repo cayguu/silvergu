@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OC 设定档案 // 个人档案库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,500..800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700;900&family=Outfit:wght@300;400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css?v=20261225c">
+</head>
+<body>
+  <div class="page" id="page">
+    <div class="sysbar">
+      <span class="micro">// CONTACT ME: caygu@qq.com</span>
+      <span class="sys-right"><span class="micro">PERSONAL ARCHIVE</span></span>
+    </div>
+
+    <header class="site-head">
+      <a class="brand" href="index.html"><span class="bracket">[</span> <strong>SilverGU</strong> <span class="bracket">]</span></a>
+      <nav aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="articles.html">文章</a>
+        <a href="visual.html">视觉</a>
+        <a class="active" href="oc.html">OC</a>
+      </nav>
+      <button id="theme-toggle" type="button" aria-label="切换亮暗主题">THEME ⇄</button>
+    </header>
+
+    <main>
+      <section class="page-head section--contour">
+        <span class="ghost" aria-hidden="true">OC FILE</span>
+        <div class="page-head-inner stagger">
+          <p class="latin-band"><span>ARCHIVE SYSTEM: SIGNAL FEED</span><strong>FICTION FILE</strong></p>
+          <h1>OC 设定档案</h1>
+          <p class="micro">// 个人构想 / 图文混排 / 自定义阅读顺序</p>
+        </div>
+      </section>
+
+      <div class="hazard" aria-hidden="true"></div>
+
+      <!-- 目录与正文由 content/oc/*.md 生成；每个 md 一个块，编号按 order 自动生成 -->
+      <div class="oc-doc-layout" id="oc-doc-layout"></div>
+    </main>
+
+    <footer><span>© 2026 [ SilverGU ]</span><span>// 风格练习同人，不含官方素材</span></footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大查看">
+    <button class="lightbox-close" type="button" aria-label="关闭">×</button>
+    <img src="" alt="放大查看">
+    <span class="lightbox-cap"></span>
+  </div>
+
+  <script src="content/site-data.js?v=20261225c"></script>
+  <script src="site.js?v=20261225c"></script>
+</body>
+</html>

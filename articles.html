@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>文章档案 // 个人档案库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,500..800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700;900&family=Outfit:wght@300;400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css?v=20261225c">
+</head>
+<body>
+  <div class="page page--slow-titles" id="page">
+    <div class="sysbar">
+      <span class="micro">// CONTACT ME: caygu@qq.com</span>
+      <span class="sys-right"><span class="micro">PERSONAL ARCHIVE</span></span>
+    </div>
+
+    <header class="site-head">
+      <a class="brand" href="index.html"><span class="bracket">[</span> <strong>SilverGU</strong> <span class="bracket">]</span></a>
+      <nav aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a class="active" href="articles.html">文章</a>
+        <a href="visual.html">视觉</a>
+        <a href="oc.html">OC</a>
+      </nav>
+      <button id="theme-toggle" type="button" aria-label="切换亮暗主题">THEME ⇄</button>
+    </header>
+
+    <main>
+      <section class="page-head section--contour">
+        <span class="ghost" aria-hidden="true">ARTICLES</span>
+        <div class="page-head-inner stagger">
+          <a class="back-link" href="index.html">← 返回首页</a>
+          <p class="latin-band"><span>ARCHIVE SYSTEM: SIGNAL FEED</span><strong>ARTICLE LOG</strong></p>
+          <h1>文章档案</h1>
+          <p class="micro" id="article-count">// 长文 · 笔记　03 ENTRIES / UPDATED 2026.12.14</p>
+        </div>
+      </section>
+
+      <div class="hazard" aria-hidden="true"></div>
+
+      <section class="list-page section--contour reveal">
+        <span class="divider" aria-hidden="true"></span>
+        <div class="section-title">
+          <span class="section-slide" aria-hidden="true"><i></i></span>
+          <span class="eyebrow">INDEX</span>
+          <h2>全部文章</h2>
+          <span class="micro">点击条目进入阅读界面</span>
+        </div>
+        <p class="list-intro">档案索引已载入。在册三类信号：学习笔记、观点输出与提效方案，按序列锚定成列，最新批次列于首位；点选任一条目即可调阅正文，目录同步展开。</p>
+
+        <!-- 内容来自 content/site-data.js 的 posts，按数组顺序显示 -->
+        <div class="article-index" id="article-index"></div>
+      </section>
+    </main>
+
+    <footer><span>© 2026 [ SilverGU ]</span><span>// 风格练习同人，不含官方素材</span></footer>
+  </div>
+
+  <script src="content/site-data.js?v=20261225c"></script>
+  <script src="site.js?v=20261225c"></script>
+</body>
+</html>
